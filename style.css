@@ -1,0 +1,99 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf2f8;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #aaa;
+}
+
+h1 {
+    color: #1a5276;
+}
+
+.subtitle {
+    color: gray;
+}
+
+.inputs {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+select {
+    padding: 10px;
+    width: 80px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+button {
+    background: #2471a3;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #154360;
+}
+
+.result {
+    background: #d6eaf8;
+    padding: 15px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.result span {
+    color: #1a5276;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 12px;
+}
+
+th {
+    background: #2471a3;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #eaf2f8;
+}
+
+.formula {
+    margin-top: 25px;
+    background: #f4f6f7;
+    padding: 15px;
+    border-radius: 10px;
+}

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Half Adder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>HALF ADDER CALCULATOR</h1>
+        <p class="subtitle">Digital Electronics Logic Circuit</p>
+
+        <h2>Enter Binary Inputs</h2>
+
+        <div class="inputs">
+            <div>
+                <label>Input A</label>
+                <select id="a">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Input B</label>
+                <select id="b">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                </select>
+            </div>
+        </div>
+
+        <button onclick="calculate()">Calculate</button>
+
+        <div class="result">
+            <h2>Output</h2>
+            <p>Sum (S): <span id="sum">0</span></p>
+            <p>Carry (C): <span id="carry">0</span></p>
+        </div>
+
+        <h2>Truth Table</h2>
+
+        <table>
+            <tr>
+                <th>A</th>
+                <th>B</th>
+                <th>Sum</th>
+                <th>Carry</th>
+            </tr>
+            <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+        </table>
+
+        <div class="formula">
+            <h2>Boolean Expressions</h2>
+            <p>Sum = A XOR B</p>
+            <p>Carry = A AND B</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
